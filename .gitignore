@@ -1,0 +1,17 @@
+# Binaries and test output
+/function
+*.exe
+*.test
+*.out
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.DS_Store
+.idea
+.vscode
+
+*.zip

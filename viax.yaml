@@ -1,0 +1,5 @@
+function:
+  type: FUNCTION
+  name: your_function_name_here
+  runtime: Go1.27
+  version: 1.0.0
